@@ -50,7 +50,7 @@ export default function LocationSection() {
               <div className="loc-icon-wrap"><i className="fa fa-phone"></i></div>
               <div>
                 <div className="loc-lbl">Reservations</div>
-                <div className="loc-val">+91 77986 85666 · +91 86051 62448 · +91 88061 12300  </div>
+                <div className="loc-val">+91 77986 95666 · +91 86051 62448 · +91 88061 12300  </div>
               </div>
             </div>
 

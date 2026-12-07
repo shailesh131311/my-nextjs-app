@@ -464,7 +464,7 @@ export default function BanquetPage() {
                                 {
                                     icon: "fa fa-phone",
                                     lbl: "Reservations",
-                                    val: `+91 77986 85666 · +91 86051 62448 · +91 88061 12300`,
+                                    val: `+91 77986 95666 · +91 86051 62448 · +91 88061 12300`,
                                     delay: "fd3",
                                 },
                                 {

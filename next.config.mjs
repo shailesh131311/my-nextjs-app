@@ -1,7 +1,15 @@
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-  reactStrictMode: true,
+    reactStrictMode: true,
+
+    // Generate static HTML website
+    output: 'export',
+
+    // Disable Next.js image optimization for static hosting
+    images: {
+        unoptimized: true,
+    },
 };
 
 export default nextConfig;

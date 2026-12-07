@@ -60,7 +60,7 @@ function Footer() {
                 <a href="mailto:info@chrhospitality.com">info@chrhospitality.com</a>
               </li>
               <li style={{ marginTop: '6px' }}>
-                <a href="tel:+917798685666">+91 77986 85666</a><br /><br />
+                <a href="tel:+917798695666">+91 77986 95666</a><br /><br />
                 <a href="tel:+918605162448">+91 86051 62448</a><br /><br />
                 <a href="tel:+918806112300">+91 88061 12300</a><br /><br />
               </li>

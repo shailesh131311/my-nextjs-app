@@ -22,7 +22,7 @@ const DEPARTMENTS = [
                 label: "Phone",
                 value: (
                     <>
-                        <a href="tel:+917798685666">+91 77986 85666</a>
+                        <a href="tel:+917798695666">+91 77986 95666</a>
                         &nbsp;·&nbsp;
                         <a href="tel:+918605162448">+91 86051 62448</a>
                     </>
@@ -609,7 +609,7 @@ function CtaStrip() {
                         </p>
                         <div className="cta-btns fade-up fd4 in">
                             <a href="https://bookings.resavenue.com/engine-ibe/search?regCode=TTEC0622" className="btn-forest">Book Direct</a>
-                            <a href="tel:+917798685666" className="btn-outline-forest">Call Us Now</a>
+                            <a href="tel:+917798695666" className="btn-outline-forest">Call Us Now</a>
                         </div>
                     </div>
                 </div>
